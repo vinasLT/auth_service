@@ -43,3 +43,4 @@ id,name,description,resource,action,created_at
 42,Write own plan,Write own plan,payments.plan.own,write,2026-11-09 11:50:00.000000+00
 43,Read SEO jobs,Read scheduled job health and run history,api_service.seo_jobs.all,read,2026-11-16 12:00:00.000000+00
 44,Write resale,Mark vehicles purchased for resale and set their price,api_service.resale.all,write,2026-11-30 12:00:00.000000+00
+45,Hide vehicles,Hide a vehicle by VIN and restore it on the public site,api_service.hidden_vehicles.all,write,2026-12-14 12:00:00.000000+00
